@@ -1,0 +1,95 @@
+/**
+ * DESIGN TOKENS — Pangasinan Heritage
+ * Atomic Design Level: Atoms (Color & Typography tokens)
+ * -------------------------------------------------------
+ * All design decisions are centralised here so every
+ * component inherits from a single source of truth.
+ */
+
+:root {
+  /* ── Color Palette ───────────────────────────────── */
+  --color-primary:        #0d6e5e;   /* Deep teal – ocean/forest */
+  --color-primary-dark:   #094e43;
+  --color-primary-light:  #e6f4f1;
+  --color-secondary:      #e07b39;   /* Warm amber – sunsets     */
+  --color-secondary-dark: #a34a14;   /* 5.6:1 with white text */
+  --color-accent:         #f5c842;   /* Golden sand              */
+  --color-surface:        #ffffff;
+  --color-surface-alt:    #f8f9fa;
+  --color-border:         #dee2e6;
+  --color-text-primary:   #1a1a2e;
+  --color-text-secondary: #4a5568;
+  --color-text-muted:     #5f6b7a;   /* 5.4:1 on white (WCAG AA) */
+  --color-text-on-dark:   #ffffff;
+  --color-error:          #c62828;
+  --color-success:        #2e7d32;
+
+  /* ── Typography ───────────────────────────────────── */
+  --font-display: 'Playfair Display', Georgia, serif;
+  --font-body:    'Inter', system-ui, -apple-system, sans-serif;
+
+  --text-xs:   0.75rem;   /* 12px */
+  --text-sm:   0.875rem;  /* 14px */
+  --text-base: 1rem;      /* 16px */
+  --text-lg:   1.125rem;  /* 18px */
+  --text-xl:   1.25rem;   /* 20px */
+  --text-2xl:  1.5rem;    /* 24px */
+  --text-3xl:  1.875rem;  /* 30px */
+  --text-4xl:  2.25rem;   /* 36px */
+  --text-5xl:  3rem;      /* 48px */
+
+  --font-normal:    400;
+  --font-medium:    500;
+  --font-semibold:  600;
+  --font-bold:      700;
+
+  --leading-tight:  1.25;
+  --leading-normal: 1.5;
+  --leading-relaxed:1.75;
+
+  /* ── Spacing (4px base grid) ─────────────────────── */
+  --space-1:  0.25rem;
+  --space-2:  0.5rem;
+  --space-3:  0.75rem;
+  --space-4:  1rem;
+  --space-5:  1.25rem;
+  --space-6:  1.5rem;
+  --space-8:  2rem;
+  --space-10: 2.5rem;
+  --space-12: 3rem;
+  --space-16: 4rem;
+  --space-20: 5rem;
+  --space-24: 6rem;
+
+  /* ── Border Radius ────────────────────────────────── */
+  --radius-sm:   0.25rem;
+  --radius-md:   0.5rem;
+  --radius-lg:   0.75rem;
+  --radius-xl:   1rem;
+  --radius-2xl:  1.5rem;
+  --radius-full: 9999px;
+
+  /* ── Shadows ──────────────────────────────────────── */
+  --shadow-sm:  0 1px 3px rgba(0,0,0,.08), 0 1px 2px rgba(0,0,0,.06);
+  --shadow-md:  0 4px 6px rgba(0,0,0,.07), 0 2px 4px rgba(0,0,0,.06);
+  --shadow-lg:  0 10px 15px rgba(0,0,0,.08), 0 4px 6px rgba(0,0,0,.05);
+  --shadow-xl:  0 20px 25px rgba(0,0,0,.10), 0 8px 10px rgba(0,0,0,.04);
+
+  /* ── Transitions ──────────────────────────────────── */
+  --transition-fast:   150ms ease;
+  --transition-base:   250ms ease;
+  --transition-slow:   400ms ease;
+
+  /* ── Layout ───────────────────────────────────────── */
+  --max-width-content: 75rem;  /* 1200px */
+  --max-width-text:    42rem;  /* 672px  */
+  --header-height:     4rem;
+
+  /* ── Z-index ──────────────────────────────────────── */
+  --z-dropdown: 100;
+  --z-sticky:   200;
+  --z-modal:    300;
+}
+
+/* Light theme only: declared so browsers do not auto-darken form controls. */
+:root { color-scheme: light; }
